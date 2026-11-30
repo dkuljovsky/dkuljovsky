@@ -1,16 +1,17 @@
-## Hi there 👋
+# Dávid Kuljovský
 
-<!--
-**dkuljovsky/dkuljovsky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer with several years of commercial experience, currently building complex web applications. Focused on solutions that make sense both technically and for end users.
 
-Here are some ideas to get you started:
+### Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Languages:** JavaScript, TypeScript, C#, Go
+* **Frontend:** Vue.js, Nuxt, React, TailwindCSS
+* **Backend:** Node.js, Bun, .NET, PocketBase
+* **Databases:** MySQL, PostgreSQL, MongoDB, Redis
+* **Infrastructure:** Docker, GitHub Actions
+
+### Links
+
+* **Portfolio:** [kuljovsky.dev](https://kuljovsky.dev/en)
+* **GitLab:** [gitlab.com](https://gitlab.com)
+* **LinkedIn:** [linkedin.com](https://www.linkedin.com)
