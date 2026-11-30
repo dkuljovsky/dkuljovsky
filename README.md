@@ -1,5 +1,3 @@
-# Dávid Kuljovský
-
 Software developer with several years of commercial experience, currently building complex web applications. Focused on solutions that make sense both technically and for end users.
 
 ### Tech Stack
